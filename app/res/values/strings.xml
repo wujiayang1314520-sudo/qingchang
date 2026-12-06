@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">清场</string>
+    <string name="app_tagline">本鱼先看一眼</string>
+
+    <string name="tab_user">用户应用</string>
+    <string name="tab_system">系统应用</string>
+
+    <string name="status_disconnected">未连接</string>
+    <string name="status_connecting">连接中…</string>
+    <string name="status_connected">已连接 %s</string>
+    <string name="status_failed">连接失败</string>
+
+    <string name="btn_connect">连接</string>
+    <string name="btn_refresh">刷新</string>
+    <string name="btn_settings">设置</string>
+
+    <string name="empty_hint">列表是空的，先连接 ADB</string>
+    <string name="loading_hint">读取中…</string>
+
+    <string name="st_running">运行中</string>
+    <string name="st_standby">待机</string>
+    <string name="st_stopped">已停</string>
+    <string name="st_safe">受保护</string>
+    <string name="st_unknown">未知</string>
+
+    <string name="splash_note">壳先立着，内核慢慢填</string>
+</resources>

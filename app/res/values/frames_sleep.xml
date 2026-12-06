@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <array name="pf_sleep_frames">
+    <item>@drawable/pf_sleep_00</item>
+    <item>@drawable/pf_sleep_01</item>
+    <item>@drawable/pf_sleep_02</item>
+    <item>@drawable/pf_sleep_03</item>
+    <item>@drawable/pf_sleep_04</item>
+    <item>@drawable/pf_sleep_05</item>
+    <item>@drawable/pf_sleep_06</item>
+    <item>@drawable/pf_sleep_07</item>
+    <item>@drawable/pf_sleep_08</item>
+    <item>@drawable/pf_sleep_09</item>
+    <item>@drawable/pf_sleep_10</item>
+    <item>@drawable/pf_sleep_11</item>
+    <item>@drawable/pf_sleep_12</item>
+    <item>@drawable/pf_sleep_13</item>
+  </array>
+</resources>

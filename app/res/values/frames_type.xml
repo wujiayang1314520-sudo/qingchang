@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <array name="pf_type_frames">
+    <item>@drawable/pf_type_00</item>
+    <item>@drawable/pf_type_01</item>
+    <item>@drawable/pf_type_02</item>
+    <item>@drawable/pf_type_03</item>
+    <item>@drawable/pf_type_04</item>
+    <item>@drawable/pf_type_05</item>
+    <item>@drawable/pf_type_06</item>
+    <item>@drawable/pf_type_07</item>
+    <item>@drawable/pf_type_08</item>
+    <item>@drawable/pf_type_09</item>
+    <item>@drawable/pf_type_10</item>
+    <item>@drawable/pf_type_11</item>
+    <item>@drawable/pf_type_12</item>
+    <item>@drawable/pf_type_13</item>
+  </array>
+</resources>

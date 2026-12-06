@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <array name="pf_idle_frames">
+    <item>@drawable/pf_idle_00</item>
+    <item>@drawable/pf_idle_01</item>
+    <item>@drawable/pf_idle_02</item>
+    <item>@drawable/pf_idle_03</item>
+    <item>@drawable/pf_idle_04</item>
+    <item>@drawable/pf_idle_05</item>
+    <item>@drawable/pf_idle_06</item>
+    <item>@drawable/pf_idle_07</item>
+    <item>@drawable/pf_idle_08</item>
+    <item>@drawable/pf_idle_09</item>
+    <item>@drawable/pf_idle_10</item>
+    <item>@drawable/pf_idle_11</item>
+    <item>@drawable/pf_idle_12</item>
+    <item>@drawable/pf_idle_13</item>
+  </array>
+</resources>

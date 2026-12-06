@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#0D0D0F</color>
+    <color name="bg_card">#16161A</color>
+    <color name="gold">#B8912F</color>
+    <color name="gold_dim">#7A5F1F</color>
+    <color name="gold_classic">#8C6A20</color>
+    <color name="text">#E8E4DA</color>
+    <color name="text_dim">#8A8578</color>
+    <color name="danger">#C4553F</color>
+    <color name="st_running">#F5F5F5</color>
+    <color name="st_standby">#9A9A9A</color>
+    <color name="st_stopped">#2A2A2A</color>
+</resources>
